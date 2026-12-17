@@ -86,3 +86,4 @@ No CDN requests, no analytics, no cookies. Uploaded files never leave the browse
 **Not tested in a real browser** (no real browser was available): the visual layout on mobile and desktop, the Image Compressor / Resizer / Format Converter / Image to PDF / QR Code Reader with real photos, clipboard copy and file downloads. These use standard browser APIs (canvas, File, Blob, clipboard), but please try each once after deploying, and report anything odd.
 
 Some browsers (older Safari) cannot create WebP files; the tools show a clear message when that happens.
+<!-- Trigger Cloudflare Pages deployment -->
