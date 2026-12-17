@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image Compressor – Compress JPG, PNG &amp; WebP Online | ToolNest</title>
+<meta name="description" content="Compress JPG, PNG and WebP images in your browser. Adjust quality, see the size saved and download the smaller file. Nothing is uploaded.">
+<link rel="canonical" href="https://YOUR-DOMAIN.com/tools/image-compressor/">
+<meta name="theme-color" content="#087653">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Image Compressor – Compress JPG, PNG &amp; WebP Online | ToolNest">
+<meta property="og:description" content="Compress JPG, PNG and WebP images in your browser. Adjust quality, see the size saved and download the smaller file. Nothing is uploaded.">
+<meta property="og:url" content="https://YOUR-DOMAIN.com/tools/image-compressor/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image Compressor", "url": "https://YOUR-DOMAIN.com/tools/image-compressor/", "description": "Compress JPG, PNG and WebP images in your browser. Adjust quality, see the size saved and download the smaller file. Nothing is uploaded.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my image uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The image is compressed by your own browser using a canvas. It is never sent to a server."}}, {"@type": "Question", "name": "Which quality should I choose?", "acceptedAnswer": {"@type": "Answer", "text": "For photos, 70–80% is a good balance. Use a higher value for images with fine text or sharp edges."}}, {"@type": "Question", "name": "Why does a PNG not get smaller?", "acceptedAnswer": {"@type": "Answer", "text": "PNG is a lossless format and ignores the quality setting. Switch the output format to WebP or JPEG to reduce its size. JPEG does not support transparency, so transparent areas become white."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://YOUR-DOMAIN.com/"}, {"@type": "ListItem", "position": 2, "name": "Image Tools", "item": "https://YOUR-DOMAIN.com/image-tools/"}, {"@type": "ListItem", "position": 3, "name": "Image Compressor", "item": "https://YOUR-DOMAIN.com/tools/image-compressor/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="site-head"><div class="wrap"><a class="logo" href="../../" aria-label="ToolNest home"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#087653"/><path d="M6 17c2 7.5 18 7.5 20 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M9.5 15c2 4 11 4 13 0" fill="none" stroke="#65D6A3" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="10.5" r="3.4" fill="#65D6A3"/></svg><span>ToolNest</span></a><nav class="nav" aria-label="Main"><a href="../../">Home</a><a href="../../image-tools/" aria-current="page">Image Tools</a><a href="../../pdf-tools/">PDF Tools</a><a href="../../text-tools/">Text Tools</a><a href="../../developer-tools/">Developer Tools</a><a href="../../calculators/">Calculators</a></nav></div></header>
+<main id="main">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../image-tools/">Image Tools</a></li><li aria-current="page">Image Compressor</li></ol></nav>
+<h1>Image Compressor</h1>
+<p class="intro">Make photos and graphics smaller so they load faster and fit email or upload limits. Pick a quality level, compare the file sizes and download the result. Your image never leaves your device.</p>
+<section class="tool" id="tool" aria-label="Image Compressor">
+<noscript><p class="status err">JavaScript is required to use this tool. Please enable it in your browser.</p></noscript>
+<label class="drop" id="drop" for="file"><strong>Choose an image</strong><span>or drag and drop it here · JPG, PNG or WebP</span></label>
+<input class="sr" type="file" id="file" accept="image/jpeg,image/png,image/webp">
+<div id="panel" hidden>
+ <div class="grid-2">
+  <div class="field"><label for="fmt">Output format</label>
+   <select id="fmt"><option value="keep">Same as original</option><option value="image/jpeg">JPEG</option><option value="image/webp">WebP (smallest)</option></select></div>
+  <div class="field"><label for="q">Quality: <output id="qv">75</output>%</label><input type="range" id="q" min="10" max="100" value="75"></div>
+ </div>
+ <div class="stats">
+  <div class="stat"><span>Original size</span><strong id="so">–</strong></div>
+  <div class="stat"><span>Compressed size</span><strong id="sc">–</strong></div>
+  <div class="stat big"><span>Saved</span><strong id="ss">–</strong></div>
+ </div>
+ <div class="preview"><img id="prev" alt="Preview of the compressed image"></div>
+ <div class="row"><button class="btn" id="dl" type="button">Download compressed image</button></div>
+</div><p class="status" id="msg" role="status" hidden></p>
+</section>
+<section><h2>How to use the Image Compressor</h2><ol class="steps"><li>Choose a JPG, PNG or WebP image, or drag it onto the box.</li><li>Move the quality slider. Around 70–80% usually looks the same but is much smaller.</li><li>Check the original size, the new size and the percentage saved.</li><li>Press Download compressed image.</li></ol></section>
+<section><h2>Frequently asked questions</h2><details><summary>Is my image uploaded anywhere?</summary><p>No. The image is compressed by your own browser using a canvas. It is never sent to a server.</p></details><details><summary>Which quality should I choose?</summary><p>For photos, 70–80% is a good balance. Use a higher value for images with fine text or sharp edges.</p></details><details><summary>Why does a PNG not get smaller?</summary><p>PNG is a lossless format and ignores the quality setting. Switch the output format to WebP or JPEG to reduce its size. JPEG does not support transparency, so transparent areas become white.</p></details></section>
+<section class="section"><h2>Related tools</h2><div class="grid"><a class="card" href="../../tools/image-resizer/"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v6h6M20 10V4h-6M4 20 20 4"/></svg></span><span><strong>Image Resizer</strong><span class="d">Set an exact width and height</span></span></a><a class="card" href="../../tools/image-format-converter/"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></span><span><strong>Image Format Converter</strong><span class="d">Convert between PNG, JPEG and WebP</span></span></a><a class="card" href="../../tools/image-to-pdf/"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><circle cx="10" cy="13" r="1.2"/><path d="m8 19 3-3 2 2 2-2"/></svg></span><span><strong>Image to PDF</strong><span class="d">Combine images into one PDF</span></span></a></div>
+<p style="margin-top:14px">More in <a href="../../image-tools/">Image Tools</a>.</p></section>
+</div>
+</main>
+<footer class="site-foot"><div class="wrap"><div class="foot-grid"><div><a class="logo" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="#087653"/><path d="M6 17c2 7.5 18 7.5 20 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M9.5 15c2 4 11 4 13 0" fill="none" stroke="#65D6A3" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="10.5" r="3.4" fill="#65D6A3"/></svg><span>ToolNest</span></a><p style="margin-top:10px;max-width:320px">Free online tools that run in your browser. No account, no uploads of your files.</p></div><div><h2>Categories</h2><ul><li><a href="../../image-tools/">Image Tools</a></li><li><a href="../../pdf-tools/">PDF Tools</a></li><li><a href="../../text-tools/">Text Tools</a></li><li><a href="../../developer-tools/">Developer Tools</a></li><li><a href="../../calculators/">Calculators</a></li></ul></div><div><h2>Popular tools</h2><ul><li><a href="../../tools/image-compressor/">Image Compressor</a></li><li><a href="../../tools/pdf-merger/">PDF Merger</a></li><li><a href="../../tools/word-counter/">Word Counter</a></li><li><a href="../../tools/qr-code-generator/">QR Code Generator</a></li><li><a href="../../tools/json-formatter/">JSON Formatter</a></li><li><a href="../../tools/password-generator/">Password Generator</a></li></ul></div><div><h2>ToolNest</h2><ul><li><a href="../../">Home</a></li><li><a href="../../about/">About</a></li><li><a href="../../privacy/">Privacy</a></li></ul></div></div><p class="copy">© 2026 ToolNest. Tools run locally in your browser.</p></div></footer>
+<script defer src="../../assets/js/site.js"></script>
+<script defer src="../../assets/js/tools/image-compressor.js"></script>
+</body>
+</html>
