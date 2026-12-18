@@ -149,7 +149,7 @@ document.querySelectorAll('.tool input').forEach(function(i){i.addEventListener(
  steps=['Find the calculation you need among the four boxes.','Enter your numbers. Decimals are allowed, for example 12.5.','Read the result straight away. There is no button to press.'],
  faqs=[('How do I calculate a discount?','Use the last box. Enter the price and the discount percentage, then read the Decreased value for the new price.'),
   ('How is percentage change calculated?','It is (new value − old value) ÷ old value × 100. A positive result is an increase and a negative result is a decrease.'),
-  ('Why does it say the value cannot be zero?','Dividing by zero is undefined, so a percentage of zero or a change from zero cannot be calculated.')],
+  ('Why does it say the value cannot be zero?','A percentage of zero is defined: X% of 0 equals 0. However, finding what percent X is of 0, or calculating percentage change from an old value of 0, requires division by zero and is undefined.')],
  related=['unit-converter','loan-calculator','age-calculator']),
 
 dict(slug='loan-calculator', name='Loan Calculator', cat='calculators',

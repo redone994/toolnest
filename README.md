@@ -50,7 +50,7 @@ Folder URLs such as `/tools/json-formatter/` work directly and survive a page re
 
 ## Set your real domain (important for SEO)
 
-The canonical URLs, Open Graph URLs, `sitemap.xml` and `robots.txt` currently use the placeholder **`https://YOUR-DOMAIN.com`**. When you have your domain, run this once from the project root:
+The canonical URLs, Open Graph URLs, `sitemap.xml` and `robots.txt` use **`https://toolnest-80y.pages.dev`** by default. If you later move to a custom domain, run this from the project root:
 
 ```
 python3 dev/build.py --domain https://your-real-domain.com

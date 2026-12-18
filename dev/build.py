@@ -11,7 +11,7 @@ from tools_c import TOOLS_C
 from tools_d import TOOLS_D
 
 ap = argparse.ArgumentParser()
-ap.add_argument('--domain', default='https://YOUR-DOMAIN.com')
+ap.add_argument('--domain', default='https://toolnest-80y.pages.dev')
 DOMAIN = ap.parse_args().domain.rstrip('/')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
@@ -237,7 +237,7 @@ priv = f'''<div class="wrap prose-page">{crumbs('../', [('Home', '../'), ('Priva
 <h2>Hosting</h2>
 <p>Like any website, the host that serves these pages may keep standard technical server logs, such as IP address and requested page. This does not include the content you enter into a tool.</p>
 <h2>Contact</h2>
-<p>Contact details will be added here when the website goes live.</p></div>'''
+<p>If you have questions about this Privacy Policy or ToolNest, you can contact us at: <a href="mailto:toolnest.contact@tutamail.com">toolnest.contact@tutamail.com</a></p></div>'''
 write('privacy/index.html', page('../', 'privacy/', f'Privacy – {BRAND}', f'How {BRAND} handles your data: files and text stay in your browser and are not uploaded.', priv))
 urls += [('about/', '0.3'), ('privacy/', '0.3')]
 
